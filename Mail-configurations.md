@@ -15,11 +15,12 @@ This error happens when using msmtp with several accounts. Error was solved upst
 # how to have mbsync automatically update notmuch
 
 Wrap the mbsync executable
+
     programs.mbsync = {
       enable = true;
       package = pkgs.writeShellScriptBin "mbsync" ''
-      ${pkgs.isync}/bin/mbsync $@
-      notmuch new
+        ${pkgs.isync}/bin/mbsync $@
+        notmuch new
       '';
     };
 
