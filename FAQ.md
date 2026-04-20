@@ -6,7 +6,7 @@ If you dont care about backups, you can also set `home.file."file.foo".force = t
 
 ## How to symlink some files without copying their content in the store ?
 
-Use `home.file."file.foo".source = config.lib.file.mkOutOfStoreSymlink ./path/to/file/to/link;`.
+Use `home.file."file.foo".source = config.lib.file.mkOutOfStoreSymlink "/absolute/path/to/file/to/link";`.
 
 ## How to change where home-manager generates a program configuration ?
 
